@@ -1,0 +1,22 @@
+Period: Jan 1997 to Sep 2026  |  Commodities: 7
+
+Annualised volatility of monthly returns (%), highest first:
+  natural_gas         57.0
+  brent_crude_oil     35.9
+  wti_crude_oil       34.9
+  wheat               24.4
+  maize               20.5
+  copper              20.5
+  aluminium           16.5
+
+Most correlated pair : brent_crude_oil & wti_crude_oil (0.95)
+Least correlated pair: natural_gas & wheat (0.07)
+
+Largest peak-to-trough fall (%):
+  natural_gas         -88.9
+  wti_crude_oil       -87.6
+  brent_crude_oil     -86.2
+  wheat               -69.7
+  copper              -64.4
+  maize               -56.8
+  aluminium           -56.4
